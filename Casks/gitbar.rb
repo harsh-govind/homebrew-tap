@@ -1,6 +1,6 @@
 cask "gitbar" do
-  version "1.1.0"
-  sha256 "7b18050a49b7993a0680b458d63a769c200bb428eb35dab83163797efab1db01"
+  version "1.2.0"
+  sha256 "ab55f4a940b8e671462b3faec785348d7260ad848e31644261bdd59566e37b28"
 
   url "https://github.com/harsh-govind/gitbar/releases/download/v#{version}/GitBar.zip"
   name "GitBar"
@@ -12,6 +12,7 @@ cask "gitbar" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "GitBar.app"
