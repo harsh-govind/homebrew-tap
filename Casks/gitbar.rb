@@ -1,6 +1,6 @@
 cask "gitbar" do
-  version "1.2.0"
-  sha256 "ab55f4a940b8e671462b3faec785348d7260ad848e31644261bdd59566e37b28"
+  version "1.2.1"
+  sha256 "c4f030a2c2f41ebbc26496b3af5f7a9504c8b58de6ca6cab0627ab24e8b9567b"
 
   url "https://github.com/harsh-govind/gitbar/releases/download/v#{version}/GitBar.zip"
   name "GitBar"
